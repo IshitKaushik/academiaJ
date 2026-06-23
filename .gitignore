@@ -1,0 +1,13 @@
+.idea/
+out/
+
+*.iml
+*.class
+
+marksheet.db
+
+*.jar
+
+*.csv
+
+.DS_Store

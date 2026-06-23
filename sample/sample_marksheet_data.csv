@@ -1,0 +1,17 @@
+#SUBJECTS,,,,,
+Mathematics,100,,,,
+Science,100,,,,
+English,100,,,,
+Computer,100,,,,
+#GRADES,,,,,
+90,100,A+,,,
+80,89.99,A,,,
+70,79.99,B+,,,
+60,69.99,B,,,
+50,59.99,C,,,
+40,49.99,D,,,
+0,39.99,F,,,
+#STUDENTS,,,,,
+Roll No,Name,Mathematics,Science,English,Computer
+101,Asha,88,76,91,94
+102,Ravi,65,72,69,81
